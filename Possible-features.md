@@ -2,8 +2,8 @@
 - HUBO formulations should be divisible by a scalar, i.e., `HUBO / a` is again a HUBO where every coefficient is divided by *a*.
 - Translation between variable types:
   - Integer variables to boolean variables ([PyQUBO summary](https://pyqubo.readthedocs.io/en/latest/reference/integer.html)) and [Ising formulations of many NP problems](https://arxiv.org/pdf/1302.5843), Equation (20) on page 7.
-  - Boolean variables to spin variables
-  - Spin variables to boolean variables
+  - Boolean variables to spin variables, e.g., [to_hising](https://docs.dwavequantum.com/en/latest/ocean/api_ref_dimod/generated/dimod.higherorder.polynomial.BinaryPolynomial.to_hising.html#dimod.higherorder.polynomial.BinaryPolynomial.to_hising) in Ocean
+  - Spin variables to boolean variables, e.g., [to_hubo](https://docs.dwavequantum.com/en/latest/ocean/api_ref_dimod/generated/dimod.higherorder.polynomial.BinaryPolynomial.to_hubo.html#dimod.higherorder.polynomial.BinaryPolynomial.to_hubo) in Ocean
 - Convert HUBO to its corresponding tensor (e.g., QUBO becomes a matrix)
 - Convert HUBO to QUBO. See [Resource Efficient Gadgets for Compiling Adiabatic Quantum Optimization Problems](https://arxiv.org/pdf/1307.8041) and [Ocean’s make_quadratic](https://docs.dwavequantum.com/en/latest/ocean/api_ref_dimod/generated/dimod.make_quadratic.html#dimod.make_quadratic)
 - Create support for constraints as in [PyQUBO constraints](https://pyqubo.readthedocs.io/en/latest/reference/constraint.html), [linear constraints in SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.LinearConstraint.html#scipy.optimize.LinearConstraint), or [nonlinear constraints in SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint)
