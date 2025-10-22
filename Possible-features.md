@@ -7,3 +7,6 @@
 - Convert HUBO to its corresponding tensor (e.g., QUBO becomes a matrix)
 - Convert HUBO to QUBO. See [Resource Efficient Gadgets for Compiling Adiabatic Quantum Optimization Problems](https://arxiv.org/pdf/1307.8041) and [Ocean’s make_quadratic](https://docs.dwavequantum.com/en/latest/ocean/api_ref_dimod/generated/dimod.make_quadratic.html#dimod.make_quadratic)
 - Create support for constraints as in [PyQUBO constraints](https://pyqubo.readthedocs.io/en/latest/reference/constraint.html), [linear constraints in SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.LinearConstraint.html#scipy.optimize.LinearConstraint), or [nonlinear constraints in SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint)
+- [Some other functionalities](https://docs.dwavequantum.com/en/latest/ocean/api_ref_dimod/models.html#binary-polynomial-methods) that are part of Ocean, especially normalization might be useful
+- Create functionality to collect some statistics about the HUBO: count of each term, return the term with the largest coefficient, return the term with the lowest coefficient
+- 
